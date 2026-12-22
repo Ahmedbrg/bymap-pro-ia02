@@ -1,0 +1,114 @@
+[
+  {
+    "id": "H01",
+    "shop": {"name": "Cire et Jasmin", "category": "Décoration", "city": "Nabeul"},
+    "text": "Bougie parfumée à 12,50 DT du 08/03/2027 au 14/03/2027.",
+    "expected": {
+      "products": ["Bougie parfumée"],
+      "price": 12.5,
+      "discount": null,
+      "start_date": "2027-03-08",
+      "end_date": "2027-03-14",
+      "conditions": null,
+      "misleading": false
+    }
+  },
+  {
+    "id": "H02",
+    "shop": {"name": "Plume et Cartable", "category": "Papeterie", "city": "Sfax"},
+    "text": "Remise de 15 % sur les sacs à dos et les trousses. Jusqu’à épuisement du stock.",
+    "expected": {
+      "products": ["sacs à dos", "trousses"],
+      "price": null,
+      "discount": "15 %",
+      "start_date": null,
+      "end_date": null,
+      "conditions": "Jusqu’à épuisement du stock",
+      "misleading": false
+    }
+  },
+  {
+    "id": "H03",
+    "shop": {"name": "Grain du Port", "category": "Torréfaction", "city": "Bizerte"},
+    "text": "Café moulu à 8 DT, le moins cher de Tunisie !",
+    "expected": {
+      "products": ["Café moulu"],
+      "price": 8.0,
+      "discount": null,
+      "start_date": null,
+      "end_date": null,
+      "conditions": null,
+      "misleading": true
+    }
+  },
+  {
+    "id": "H04",
+    "shop": {"name": "ثمار الساحل", "category": "مواد غذائية", "city": "المهدية"},
+    "text": "زيت زيتون بسعر 24 دينارًا من 01/11/2027 إلى 10/11/2027.",
+    "expected": {
+      "products": ["زيت زيتون"],
+      "price": 24.0,
+      "discount": null,
+      "start_date": "2027-11-01",
+      "end_date": "2027-11-10",
+      "conditions": null,
+      "misleading": false
+    }
+  },
+  {
+    "id": "H05",
+    "shop": {"name": "خطوة رياضية", "category": "أحذية", "city": "القيروان"},
+    "text": "تخفيض 20% على أحذية رياضية إلى غاية 31/08/2027.",
+    "expected": {
+      "products": ["أحذية رياضية"],
+      "price": null,
+      "discount": "20 %",
+      "start_date": null,
+      "end_date": "2027-08-31",
+      "conditions": null,
+      "misleading": false
+    }
+  },
+  {
+    "id": "H06",
+    "shop": {"name": "كأس الغلة", "category": "عصائر", "city": "سوسة"},
+    "text": "عصير برتقال بـ 4 دنانير. العرض متوفر في المحل فقط.",
+    "expected": {
+      "products": ["عصير برتقال"],
+      "price": 4.0,
+      "discount": null,
+      "start_date": null,
+      "end_date": null,
+      "conditions": "العرض متوفر في المحل فقط",
+      "misleading": false
+    }
+  },
+  {
+    "id": "H07",
+    "shop": {"name": "Fourn El Houma", "category": "Pizzeria", "city": "Ariana"},
+    "text": "Lyoum 3anna pizza margherita b 12 DT !",
+    "expected": {
+      "products": ["pizza margherita"],
+      "price": 12.0,
+      "discount": null,
+      "start_date": null,
+      "end_date": null,
+      "conditions": null,
+      "misleading": false
+    }
+  },
+  {
+    "id": "H08",
+    "shop": {"name": "Chams Optique", "category": "Optique", "city": "Monastir"},
+    "text": "Famma 25% de remise 3la les lunettes de soleil men 05/06/2027 7atta 12/06/2027.",
+    "expected": {
+      "products": ["lunettes de soleil"],
+      "price": null,
+      "discount": "25 %",
+      "start_date": "2027-06-05",
+      "end_date": "2027-06-12",
+      "conditions": null,
+      "misleading": false
+    }
+  }
+]

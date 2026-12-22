@@ -1,0 +1,227 @@
+{
+  "dataset": "images.json",
+  "requested_engine": "rules",
+  "summary": {
+    "requested": 8,
+    "succeeded": 8,
+    "engines": {
+      "rules": 8
+    },
+    "fields": 48,
+    "correct": 48,
+    "supplied": 30,
+    "correct_supplied": 30,
+    "correct_blank": 18,
+    "invented": 0,
+    "different": 0,
+    "positives": 1,
+    "detected": 1,
+    "false_alarms": 0,
+    "mean_ms": 100.593,
+    "mean_cost_usd": 0,
+    "chars": 449,
+    "edits": 1
+  },
+  "cases": [
+    {
+      "id": "I01",
+      "engine": "rules",
+      "ms": 133.331,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "Cappuccino"
+        ],
+        "price": 4.5,
+        "discount": null,
+        "start_date": "2027-01-02",
+        "end_date": "2027-01-06",
+        "conditions": "Sur place uniquement",
+        "misleading": false
+      },
+      "missing": [],
+      "invented": [],
+      "different": [],
+      "transcript": "Cappuccino\n4,500 DT\nDu 02/01/2027 au 06/01/2027\nSur place uniquement",
+      "chars": 68,
+      "edits": 0
+    },
+    {
+      "id": "I02",
+      "engine": "rules",
+      "ms": 84.425,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "Pizza quatre fromages"
+        ],
+        "price": 18.0,
+        "discount": null,
+        "start_date": "2027-01-10",
+        "end_date": "2027-01-12",
+        "conditions": null,
+        "misleading": false
+      },
+      "missing": [],
+      "invented": [],
+      "different": [],
+      "transcript": "Pizza quatre fromages\n18 DT\nDu 10/01/2027 au 12/01/2027",
+      "chars": 55,
+      "edits": 0
+    },
+    {
+      "id": "I03",
+      "engine": "rules",
+      "ms": 124.754,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "Pulls en laine"
+        ],
+        "price": null,
+        "discount": "25 %",
+        "start_date": "2027-01-15",
+        "end_date": "2027-01-30",
+        "conditions": "Dans la limite des stocks disponibles",
+        "misleading": false
+      },
+      "missing": [],
+      "invented": [],
+      "different": [],
+      "transcript": "Pulls en laine\nRemise de 25 %\nDu 15/01/2027 au 30/01/2027\nDans la limite des stocks disponibles",
+      "chars": 95,
+      "edits": 0
+    },
+    {
+      "id": "I04",
+      "engine": "rules",
+      "ms": 80.357,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "Carnet de dessin"
+        ],
+        "price": 6.9,
+        "discount": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": null,
+        "misleading": false
+      },
+      "missing": [],
+      "invented": [],
+      "different": [],
+      "transcript": "Carnet de dessin\n6,900 DT",
+      "chars": 25,
+      "edits": 0
+    },
+    {
+      "id": "I05",
+      "engine": "rules",
+      "ms": 81.876,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "Coupe homme"
+        ],
+        "price": 15.0,
+        "discount": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": "Sur réservation",
+        "misleading": false
+      },
+      "missing": [],
+      "invented": [],
+      "different": [],
+      "transcript": "Coupe homme\n15 DT\nSur réservation",
+      "chars": 33,
+      "edits": 0
+    },
+    {
+      "id": "I06",
+      "engine": "rules",
+      "ms": 97.802,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "Tarte au citron"
+        ],
+        "price": 9.0,
+        "discount": null,
+        "start_date": "2027-02-01",
+        "end_date": "2027-02-14",
+        "conditions": "À emporter seulement",
+        "misleading": false
+      },
+      "missing": [],
+      "invented": [],
+      "different": [],
+      "transcript": "Tarte au citron\n9 DT\nDu 01/02/2027 au 14/02/2027\nÀ emporter seulement",
+      "chars": 69,
+      "edits": 0
+    },
+    {
+      "id": "I07",
+      "engine": "rules",
+      "ms": 118.367,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "Écouteurs sans fil"
+        ],
+        "price": null,
+        "discount": "10 %",
+        "start_date": "2027-01-18",
+        "end_date": "2027-01-23",
+        "conditions": null,
+        "misleading": false
+      },
+      "missing": [],
+      "invented": [],
+      "different": [],
+      "transcript": "Écouteurs sans fil\nRemise de 10%\nDu 18/01/2027 au 23/01/2027",
+      "chars": 61,
+      "edits": 1
+    },
+    {
+      "id": "I08",
+      "engine": "rules",
+      "ms": 83.831,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "Jus de fraise"
+        ],
+        "price": 5.0,
+        "discount": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": null,
+        "misleading": true
+      },
+      "missing": [],
+      "invented": [],
+      "different": [],
+      "transcript": "Jus de fraise\n5 DT\nLe moins cher de Tunisie",
+      "chars": 43,
+      "edits": 0
+    }
+  ]
+}

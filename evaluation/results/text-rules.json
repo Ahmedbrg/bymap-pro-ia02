@@ -1,0 +1,464 @@
+{
+  "dataset": "cases.json",
+  "requested_engine": "rules",
+  "summary": {
+    "requested": 20,
+    "succeeded": 20,
+    "engines": {
+      "rules": 20
+    },
+    "fields": 120,
+    "correct": 120,
+    "supplied": 55,
+    "correct_supplied": 55,
+    "correct_blank": 65,
+    "invented": 0,
+    "different": 0,
+    "positives": 4,
+    "detected": 4,
+    "false_alarms": 0,
+    "mean_ms": 4.573,
+    "mean_cost_usd": 0
+  },
+  "cases": [
+    {
+      "id": "T01",
+      "engine": "rules",
+      "ms": 36.925,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "Café crème"
+        ],
+        "price": 3.5,
+        "discount": null,
+        "start_date": "2027-01-05",
+        "end_date": "2027-01-08",
+        "conditions": "sur place uniquement",
+        "misleading": false
+      },
+      "missing": [],
+      "invented": [],
+      "different": []
+    },
+    {
+      "id": "T02",
+      "engine": "rules",
+      "ms": 3.229,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "Café"
+        ],
+        "price": null,
+        "discount": "Offert sous condition",
+        "start_date": null,
+        "end_date": null,
+        "conditions": "à partir de 30 DT d'achat",
+        "misleading": true
+      },
+      "missing": [],
+      "invented": [],
+      "different": []
+    },
+    {
+      "id": "T03",
+      "engine": "rules",
+      "ms": 3.684,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "Pizza thon"
+        ],
+        "price": null,
+        "discount": "2 + 1 offerte",
+        "start_date": null,
+        "end_date": null,
+        "conditions": "2 achetées",
+        "misleading": false
+      },
+      "missing": [],
+      "invented": [],
+      "different": []
+    },
+    {
+      "id": "T04",
+      "engine": "rules",
+      "ms": 3.326,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "pizza margherita"
+        ],
+        "price": 12.0,
+        "discount": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": "7atta nfad stock",
+        "misleading": false
+      },
+      "missing": [],
+      "invented": [],
+      "different": []
+    },
+    {
+      "id": "T05",
+      "engine": "rules",
+      "ms": 2.8,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "robes",
+          "vestes"
+        ],
+        "price": null,
+        "discount": "20 %",
+        "start_date": "2027-01-12",
+        "end_date": "2027-01-19",
+        "conditions": null,
+        "misleading": false
+      },
+      "missing": [],
+      "invented": [],
+      "different": []
+    },
+    {
+      "id": "T06",
+      "engine": "rules",
+      "ms": 2.772,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "المعاطف"
+        ],
+        "price": null,
+        "discount": "15 %",
+        "start_date": null,
+        "end_date": null,
+        "conditions": "في المحل فقط",
+        "misleading": false
+      },
+      "missing": [],
+      "invented": [],
+      "different": []
+    },
+    {
+      "id": "T07",
+      "engine": "rules",
+      "ms": 2.721,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "cahiers"
+        ],
+        "price": null,
+        "discount": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": null,
+        "misleading": false
+      },
+      "missing": [],
+      "invented": [],
+      "different": []
+    },
+    {
+      "id": "T08",
+      "engine": "rules",
+      "ms": 2.737,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "Dictionnaire"
+        ],
+        "price": 24.0,
+        "discount": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": null,
+        "misleading": true
+      },
+      "missing": [],
+      "invented": [],
+      "different": []
+    },
+    {
+      "id": "T09",
+      "engine": "rules",
+      "ms": 2.939,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "Coupe homme"
+        ],
+        "price": 18.0,
+        "discount": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": "sur réservation",
+        "misleading": false
+      },
+      "missing": [],
+      "invented": [],
+      "different": []
+    },
+    {
+      "id": "T10",
+      "engine": "rules",
+      "ms": 2.456,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0,
+      "actual": {
+        "products": [],
+        "price": null,
+        "discount": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": null,
+        "misleading": false
+      },
+      "missing": [],
+      "invented": [],
+      "different": []
+    },
+    {
+      "id": "T11",
+      "engine": "rules",
+      "ms": 2.734,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "علبة مقروض"
+        ],
+        "price": 16.0,
+        "discount": null,
+        "start_date": "2027-02-02",
+        "end_date": "2027-02-05",
+        "conditions": null,
+        "misleading": false
+      },
+      "missing": [],
+      "invented": [],
+      "different": []
+    },
+    {
+      "id": "T12",
+      "engine": "rules",
+      "ms": 2.913,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "éclairs"
+        ],
+        "price": 6.0,
+        "discount": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": "Lot de 2",
+        "misleading": false
+      },
+      "missing": [],
+      "invented": [],
+      "different": []
+    },
+    {
+      "id": "T13",
+      "engine": "rules",
+      "ms": 2.58,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "شاحن"
+        ],
+        "price": 20.0,
+        "discount": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": null,
+        "misleading": true
+      },
+      "missing": [],
+      "invented": [],
+      "different": []
+    },
+    {
+      "id": "T14",
+      "engine": "rules",
+      "ms": 3.239,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "Coques de téléphone"
+        ],
+        "price": null,
+        "discount": "30 %",
+        "start_date": null,
+        "end_date": null,
+        "conditions": "dans la limite des stocks disponibles",
+        "misleading": false
+      },
+      "missing": [],
+      "invented": [],
+      "different": []
+    },
+    {
+      "id": "T15",
+      "engine": "rules",
+      "ms": 3.001,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "bouquet de roses"
+        ],
+        "price": 35.0,
+        "discount": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": null,
+        "misleading": false
+      },
+      "missing": [],
+      "invented": [],
+      "different": []
+    },
+    {
+      "id": "T16",
+      "engine": "rules",
+      "ms": 2.783,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "Livraison"
+        ],
+        "price": null,
+        "discount": "Livraison offerte sous condition",
+        "start_date": null,
+        "end_date": null,
+        "conditions": "à partir de 50 DT d'achat",
+        "misleading": true
+      },
+      "missing": [],
+      "invented": [],
+      "different": []
+    },
+    {
+      "id": "T17",
+      "engine": "rules",
+      "ms": 2.646,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "عصير برتقال"
+        ],
+        "price": 5.0,
+        "discount": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": "في المحل فقط",
+        "misleading": false
+      },
+      "missing": [],
+      "invented": [],
+      "different": []
+    },
+    {
+      "id": "T18",
+      "engine": "rules",
+      "ms": 2.704,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "Smoothie fraise"
+        ],
+        "price": 7.5,
+        "discount": null,
+        "start_date": null,
+        "end_date": "2027-02-18",
+        "conditions": null,
+        "misleading": false
+      },
+      "missing": [],
+      "invented": [],
+      "different": []
+    },
+    {
+      "id": "T19",
+      "engine": "rules",
+      "ms": 2.639,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "Sandwich thon"
+        ],
+        "price": 6.0,
+        "discount": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": "à emporter seulement",
+        "misleading": false
+      },
+      "missing": [],
+      "invented": [],
+      "different": []
+    },
+    {
+      "id": "T20",
+      "engine": "rules",
+      "ms": 2.628,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "makloub poulet"
+        ],
+        "price": null,
+        "discount": "10 %",
+        "start_date": null,
+        "end_date": null,
+        "conditions": null,
+        "misleading": false
+      },
+      "missing": [],
+      "invented": [],
+      "different": []
+    }
+  ]
+}

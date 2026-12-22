@@ -1,0 +1,7 @@
+-r requirements.txt
+--extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+llama-cpp-python==0.3.18
+faster-whisper==1.2.1
+av==19.1.0
+numpy>=1.26,<3
+tesserocr==2.13.0

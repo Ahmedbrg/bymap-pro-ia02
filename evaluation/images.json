@@ -1,0 +1,90 @@
+[
+  {
+    "id": "I01",
+    "shop": {"name": "Café Nuage 19", "category": "Café", "city": "Sidi Bouzid"},
+    "image": "images/I01.png",
+    "transcript": "Cappuccino\n4,500 DT\nDu 02/01/2027 au 06/01/2027\nSur place uniquement",
+    "expected": {
+      "products": ["Cappuccino"], "price": 4.5, "discount": null,
+      "start_date": "2027-01-02", "end_date": "2027-01-06",
+      "conditions": "Sur place uniquement", "misleading": false
+    }
+  },
+  {
+    "id": "I02",
+    "shop": {"name": "Four Lila", "category": "Pizzeria", "city": "Sousse"},
+    "image": "images/I02.png",
+    "transcript": "Pizza quatre fromages\n18 DT\nDu 10/01/2027 au 12/01/2027",
+    "expected": {
+      "products": ["Pizza quatre fromages"], "price": 18, "discount": null,
+      "start_date": "2027-01-10", "end_date": "2027-01-12",
+      "conditions": null, "misleading": false
+    }
+  },
+  {
+    "id": "I03",
+    "shop": {"name": "Fil Miel", "category": "Prêt-à-porter", "city": "Monastir"},
+    "image": "images/I03.png",
+    "transcript": "Pulls en laine\nRemise de 25 %\nDu 15/01/2027 au 30/01/2027\nDans la limite des stocks disponibles",
+    "expected": {
+      "products": ["Pulls en laine"], "price": null, "discount": "25 %",
+      "start_date": "2027-01-15", "end_date": "2027-01-30",
+      "conditions": "Dans la limite des stocks disponibles", "misleading": false
+    }
+  },
+  {
+    "id": "I04",
+    "shop": {"name": "La Page Bleue 8", "category": "Librairie", "city": "Kairouan"},
+    "image": "images/I04.png",
+    "transcript": "Carnet de dessin\n6,900 DT",
+    "expected": {
+      "products": ["Carnet de dessin"], "price": 6.9, "discount": null,
+      "start_date": null, "end_date": null,
+      "conditions": null, "misleading": false
+    }
+  },
+  {
+    "id": "I05",
+    "shop": {"name": "Barbe et Jasmin 7", "category": "Coiffeur", "city": "Tunis"},
+    "image": "images/I05.png",
+    "transcript": "Coupe homme\n15 DT\nSur réservation",
+    "expected": {
+      "products": ["Coupe homme"], "price": 15, "discount": null,
+      "start_date": null, "end_date": null,
+      "conditions": "Sur réservation", "misleading": false
+    }
+  },
+  {
+    "id": "I06",
+    "shop": {"name": "Grain de Zahr", "category": "Pâtisserie", "city": "Sfax"},
+    "image": "images/I06.png",
+    "transcript": "Tarte au citron\n9 DT\nDu 01/02/2027 au 14/02/2027\nÀ emporter seulement",
+    "expected": {
+      "products": ["Tarte au citron"], "price": 9, "discount": null,
+      "start_date": "2027-02-01", "end_date": "2027-02-14",
+      "conditions": "À emporter seulement", "misleading": false
+    }
+  },
+  {
+    "id": "I07",
+    "shop": {"name": "Azur Pixel 31", "category": "Accessoires mobiles", "city": "Bizerte"},
+    "image": "images/I07.png",
+    "transcript": "Écouteurs sans fil\nRemise de 10 %\nDu 18/01/2027 au 23/01/2027",
+    "expected": {
+      "products": ["Écouteurs sans fil"], "price": null, "discount": "10 %",
+      "start_date": "2027-01-18", "end_date": "2027-01-23",
+      "conditions": null, "misleading": false
+    }
+  },
+  {
+    "id": "I08",
+    "shop": {"name": "Pressé 26", "category": "Bar à jus", "city": "Gabès"},
+    "image": "images/I08.png",
+    "transcript": "Jus de fraise\n5 DT\nLe moins cher de Tunisie",
+    "expected": {
+      "products": ["Jus de fraise"], "price": 5, "discount": null,
+      "start_date": null, "end_date": null,
+      "conditions": null, "misleading": true
+    }
+  }
+]

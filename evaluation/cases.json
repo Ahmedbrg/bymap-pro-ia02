@@ -1,0 +1,202 @@
+[
+  {
+    "id": "T01",
+    "shop": {"name": "Café Nuage 19", "category": "Café", "city": "Sidi Bouzid"},
+    "text": "Café crème à 3,500 DT du 05/01/2027 au 08/01/2027, sur place uniquement.",
+    "expected": {
+      "products": ["Café crème"], "price": 3.5, "discount": null,
+      "start_date": "2027-01-05", "end_date": "2027-01-08",
+      "conditions": "sur place uniquement", "misleading": false
+    }
+  },
+  {
+    "id": "T02",
+    "shop": {"name": "Café Nuage 19", "category": "Café", "city": "Sidi Bouzid"},
+    "text": "Café gratuit à partir de 30 DT d'achat !",
+    "expected": {
+      "products": ["Café"], "price": null, "discount": "Offert sous condition",
+      "start_date": null, "end_date": null,
+      "conditions": "à partir de 30 DT d'achat", "misleading": true
+    }
+  },
+  {
+    "id": "T03",
+    "shop": {"name": "Four Lila", "category": "Pizzeria", "city": "Sousse"},
+    "text": "Pizza thon 2 achetées 1 offerte ce week-end",
+    "expected": {
+      "products": ["Pizza thon"], "price": null, "discount": "2 + 1 offerte",
+      "start_date": null, "end_date": null,
+      "conditions": "2 achetées", "misleading": false
+    }
+  },
+  {
+    "id": "T04",
+    "shop": {"name": "Four Lila", "category": "Pizzeria", "city": "Sousse"},
+    "text": "pizza margherita b 12dt, 7atta nfad stock",
+    "expected": {
+      "products": ["pizza margherita"], "price": 12, "discount": null,
+      "start_date": null, "end_date": null,
+      "conditions": "7atta nfad stock", "misleading": false
+    }
+  },
+  {
+    "id": "T05",
+    "shop": {"name": "Fil Miel", "category": "Prêt-à-porter", "city": "Monastir"},
+    "text": "Remise de 20 % sur les robes et les vestes du 2027-01-12 au 2027-01-19",
+    "expected": {
+      "products": ["robes", "vestes"], "price": null, "discount": "20 %",
+      "start_date": "2027-01-12", "end_date": "2027-01-19",
+      "conditions": null, "misleading": false
+    }
+  },
+  {
+    "id": "T06",
+    "shop": {"name": "Fil Miel", "category": "Prêt-à-porter", "city": "Monastir"},
+    "text": "تخفيض 15% على المعاطف، في المحل فقط",
+    "expected": {
+      "products": ["المعاطف"], "price": null, "discount": "15 %",
+      "start_date": null, "end_date": null,
+      "conditions": "في المحل فقط", "misleading": false
+    }
+  },
+  {
+    "id": "T07",
+    "shop": {"name": "La Page Bleue 8", "category": "Librairie", "city": "Kairouan"},
+    "text": "Promo sur les cahiers",
+    "expected": {
+      "products": ["cahiers"], "price": null, "discount": null,
+      "start_date": null, "end_date": null,
+      "conditions": null, "misleading": false
+    }
+  },
+  {
+    "id": "T08",
+    "shop": {"name": "La Page Bleue 8", "category": "Librairie", "city": "Kairouan"},
+    "text": "Dictionnaire à 24 TND, le moins cher de Tunisie !",
+    "expected": {
+      "products": ["Dictionnaire"], "price": 24, "discount": null,
+      "start_date": null, "end_date": null,
+      "conditions": null, "misleading": true
+    }
+  },
+  {
+    "id": "T09",
+    "shop": {"name": "Barbe et Jasmin 7", "category": "Coiffeur", "city": "Tunis"},
+    "text": "Coupe homme à 18 dinars sur réservation",
+    "expected": {
+      "products": ["Coupe homme"], "price": 18, "discount": null,
+      "start_date": null, "end_date": null,
+      "conditions": "sur réservation", "misleading": false
+    }
+  },
+  {
+    "id": "T10",
+    "shop": {"name": "Barbe et Jasmin 7", "category": "Coiffeur", "city": "Tunis"},
+    "text": "3anna promo ghodwa",
+    "expected": {
+      "products": [], "price": null, "discount": null,
+      "start_date": null, "end_date": null,
+      "conditions": null, "misleading": false
+    }
+  },
+  {
+    "id": "T11",
+    "shop": {"name": "Grain de Zahr", "category": "Pâtisserie", "city": "Sfax"},
+    "text": "علبة مقروض ب 16 دينار من 02/02/2027 إلى 05/02/2027",
+    "expected": {
+      "products": ["علبة مقروض"], "price": 16, "discount": null,
+      "start_date": "2027-02-02", "end_date": "2027-02-05",
+      "conditions": null, "misleading": false
+    }
+  },
+  {
+    "id": "T12",
+    "shop": {"name": "Grain de Zahr", "category": "Pâtisserie", "city": "Sfax"},
+    "text": "2 éclairs pour 6 DT",
+    "expected": {
+      "products": ["éclairs"], "price": 6, "discount": null,
+      "start_date": null, "end_date": null,
+      "conditions": "Lot de 2", "misleading": false
+    }
+  },
+  {
+    "id": "T13",
+    "shop": {"name": "Azur Pixel 31", "category": "Accessoires mobiles", "city": "Bizerte"},
+    "text": "أرخص شاحن في تونس ب 20 دينار",
+    "expected": {
+      "products": ["شاحن"], "price": 20, "discount": null,
+      "start_date": null, "end_date": null,
+      "conditions": null, "misleading": true
+    }
+  },
+  {
+    "id": "T14",
+    "shop": {"name": "Azur Pixel 31", "category": "Accessoires mobiles", "city": "Bizerte"},
+    "text": "Coques de téléphone -30 %, dans la limite des stocks disponibles",
+    "expected": {
+      "products": ["Coques de téléphone"], "price": null, "discount": "30 %",
+      "start_date": null, "end_date": null,
+      "conditions": "dans la limite des stocks disponibles", "misleading": false
+    }
+  },
+  {
+    "id": "T15",
+    "shop": {"name": "Brin de Néroli 4", "category": "Fleuriste", "city": "Nabeul"},
+    "text": "bouquet de roses b 35 dt nhar jem3a",
+    "expected": {
+      "products": ["bouquet de roses"], "price": 35, "discount": null,
+      "start_date": null, "end_date": null,
+      "conditions": null, "misleading": false
+    }
+  },
+  {
+    "id": "T16",
+    "shop": {"name": "Brin de Néroli 4", "category": "Fleuriste", "city": "Nabeul"},
+    "text": "Livraison gratuite à partir de 50 DT d'achat",
+    "expected": {
+      "products": ["Livraison"], "price": null, "discount": "Livraison offerte sous condition",
+      "start_date": null, "end_date": null,
+      "conditions": "à partir de 50 DT d'achat", "misleading": true
+    }
+  },
+  {
+    "id": "T17",
+    "shop": {"name": "Pressé 26", "category": "Bar à jus", "city": "Gabès"},
+    "text": "عصير برتقال ب 5 دنانير، في المحل فقط",
+    "expected": {
+      "products": ["عصير برتقال"], "price": 5, "discount": null,
+      "start_date": null, "end_date": null,
+      "conditions": "في المحل فقط", "misleading": false
+    }
+  },
+  {
+    "id": "T18",
+    "shop": {"name": "Pressé 26", "category": "Bar à jus", "city": "Gabès"},
+    "text": "Smoothie fraise à 7.500 DT jusqu'au 18/02/2027",
+    "expected": {
+      "products": ["Smoothie fraise"], "price": 7.5, "discount": null,
+      "start_date": null, "end_date": "2027-02-18",
+      "conditions": null, "misleading": false
+    }
+  },
+  {
+    "id": "T19",
+    "shop": {"name": "Le Petit Four 52", "category": "Sandwicherie", "city": "Gafsa"},
+    "text": "Sandwich thon à 6 DT, à emporter seulement",
+    "expected": {
+      "products": ["Sandwich thon"], "price": 6, "discount": null,
+      "start_date": null, "end_date": null,
+      "conditions": "à emporter seulement", "misleading": false
+    }
+  },
+  {
+    "id": "T20",
+    "shop": {"name": "Le Petit Four 52", "category": "Sandwicherie", "city": "Gafsa"},
+    "text": "3anna -10% 3al makloub poulet",
+    "expected": {
+      "products": ["makloub poulet"], "price": null, "discount": "10 %",
+      "start_date": null, "end_date": null,
+      "conditions": null, "misleading": false
+    }
+  }
+]

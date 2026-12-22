@@ -1,0 +1,212 @@
+{
+  "dataset": "holdout.json",
+  "requested_engine": "local",
+  "summary": {
+    "requested": 8,
+    "succeeded": 8,
+    "engines": {
+      "local": 8
+    },
+    "fields": 48,
+    "correct": 43,
+    "supplied": 25,
+    "correct_supplied": 21,
+    "correct_blank": 22,
+    "invented": 1,
+    "different": 3,
+    "positives": 1,
+    "detected": 1,
+    "false_alarms": 0,
+    "mean_ms": 4514.755,
+    "mean_cost_usd": 0
+  },
+  "cases": [
+    {
+      "id": "H01",
+      "engine": "local",
+      "ms": 7003.844,
+      "input_tokens": 219,
+      "output_tokens": 38,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "Bougie parfumée"
+        ],
+        "price": 12.5,
+        "discount": null,
+        "start_date": "2027-03-08",
+        "end_date": "2027-03-14",
+        "conditions": null,
+        "misleading": false
+      },
+      "missing": [],
+      "invented": [],
+      "different": []
+    },
+    {
+      "id": "H02",
+      "engine": "local",
+      "ms": 4314.95,
+      "input_tokens": 209,
+      "output_tokens": 22,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "sacs à dos",
+          "trousses"
+        ],
+        "price": null,
+        "discount": "15 %",
+        "start_date": null,
+        "end_date": null,
+        "conditions": "Jusqu’à épuisement du stock",
+        "misleading": false
+      },
+      "missing": [],
+      "invented": [],
+      "different": []
+    },
+    {
+      "id": "H03",
+      "engine": "local",
+      "ms": 4658.043,
+      "input_tokens": 196,
+      "output_tokens": 22,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "Café moulu"
+        ],
+        "price": 8.0,
+        "discount": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": null,
+        "misleading": true
+      },
+      "missing": [],
+      "invented": [],
+      "different": []
+    },
+    {
+      "id": "H04",
+      "engine": "local",
+      "ms": 7214.279,
+      "input_tokens": 218,
+      "output_tokens": 34,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "زيت زيتون بسعر ًا"
+        ],
+        "price": 24.0,
+        "discount": null,
+        "start_date": "2027-11-01",
+        "end_date": "2027-11-10",
+        "conditions": null,
+        "misleading": false
+      },
+      "missing": [],
+      "invented": [],
+      "different": [
+        "products"
+      ]
+    },
+    {
+      "id": "H05",
+      "engine": "local",
+      "ms": 3789.926,
+      "input_tokens": 210,
+      "output_tokens": 24,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "أحذية رياضية غاية"
+        ],
+        "price": null,
+        "discount": "20 %",
+        "start_date": "2027-08-31",
+        "end_date": null,
+        "conditions": null,
+        "misleading": false
+      },
+      "missing": [
+        "end_date"
+      ],
+      "invented": [
+        "start_date"
+      ],
+      "different": [
+        "products"
+      ]
+    },
+    {
+      "id": "H06",
+      "engine": "local",
+      "ms": 2185.47,
+      "input_tokens": 200,
+      "output_tokens": 15,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "عصير برتقال"
+        ],
+        "price": 4.0,
+        "discount": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": "في المحل فقط",
+        "misleading": false
+      },
+      "missing": [],
+      "invented": [],
+      "different": [
+        "conditions"
+      ]
+    },
+    {
+      "id": "H07",
+      "engine": "local",
+      "ms": 1733.038,
+      "input_tokens": 195,
+      "output_tokens": 13,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "pizza margherita"
+        ],
+        "price": 12.0,
+        "discount": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": null,
+        "misleading": false
+      },
+      "missing": [],
+      "invented": [],
+      "different": []
+    },
+    {
+      "id": "H08",
+      "engine": "local",
+      "ms": 5218.491,
+      "input_tokens": 224,
+      "output_tokens": 34,
+      "cost_usd": 0,
+      "actual": {
+        "products": [
+          "lunettes de soleil"
+        ],
+        "price": null,
+        "discount": "25 %",
+        "start_date": "2027-06-05",
+        "end_date": "2027-06-12",
+        "conditions": null,
+        "misleading": false
+      },
+      "missing": [],
+      "invented": [],
+      "different": []
+    }
+  ]
+}
